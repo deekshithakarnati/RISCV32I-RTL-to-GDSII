@@ -1,0 +1,10 @@
+# Ignore earlier incomplete OpenLane run
+runs/RUN_2026.11.29_07.16.12/
+
+# Ignore heavy intermediate temp and log directories
+runs/*/tmp/
+runs/*/logs/
+
+# Ignore simulation waveforms and compiled binaries
+*.vcd
+*.out
