@@ -47,7 +47,7 @@ A custom 32-bit RISC-V (RV32I) processor designed in Verilog HDL and taken throu
 
 ## Physical Layout (KLayout GDSII)
 
-> *Edit this `README.md` on GitHub and drag-and-drop your KLayout `cpu.gds` screenshot here.*
+<img width="1915" height="1020" alt="physical_layout" src="https://github.com/user-attachments/assets/4da725f7-01f9-4349-99e4-0b8fdca5217a" />
 
 ---
 
